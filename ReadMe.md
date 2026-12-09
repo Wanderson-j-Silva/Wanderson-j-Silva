@@ -1,18 +1,47 @@
-# 💫 About Me:
-Olá, meu nome é Wanderson e sou formado em Análise e Desenvolvimento de Sistemas. Com uma sólida formação e experiência prática, tenho um grande interesse tanto em desenvolvimento front-end quanto back-end. Possuo proficiência em HTML, CSS, JavaScript, Python, Bootstrap, React e Angular, o que me permite criar e otimizar soluções tecnológicas completas e inovadoras.
+<h1 align="center">Olá, eu sou o Wanderson 👋</h1>
 
+<p align="center">
+  Formado em Análise e Desenvolvimento de Sistemas · Suporte de TI em ambiente hospitalar · Pernambuco, Brasil
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/wanderson.jpg/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/wanderson-silva-26663315b/) 
+<p align="center">
+  <a href="https://www.linkedin.com/in/wanderson-silva-26663315b/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/wanderson.jpg/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+</p>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Wanderson-j-Silva&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Wanderson-j-Silva&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Wanderson-j-Silva&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## 💫 Sobre mim
 
----
-[![](https://visitcount.itsvg.in/api?id=Wanderson-j-Silva&icon=2&color=0)](https://visitcount.itsvg.in)
+Sou formado em Análise e Desenvolvimento de Sistemas e trabalho com suporte de TI em ambiente hospitalar, cuidando de sistemas de gestão, hardware, software e do atendimento aos usuários no dia a dia.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Tenho interesse em desenvolvimento front-end e back-end e gosto de usar a programação para criar soluções práticas e automatizar tarefas.
+
+- 🏥 **Hoje:** suporte a sistemas hospitalares, infraestrutura e atendimento a usuários
+- 💻 **Desenvolvimento:** aplicações web com JavaScript, TypeScript, Angular e React
+- 🐍 **Automação:** scripts e ferramentas em Python
+- 📫 **Contato:** pelo [LinkedIn](https://www.linkedin.com/in/wanderson-silva-26663315b/)
+
+## 💻 Tecnologias
+
+**Front-end**
+
+![HTML5](https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/typescript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/react-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+**Back-end**
+
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=FFDD54)
+![Java](https://img.shields.io/badge/java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+## 📊 Atividade no GitHub
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Wanderson-j-Silva&theme=radical&locale=pt_BR" alt="Sequência de contribuições" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Wanderson-j-Silva&theme=radical" alt="Linguagens mais usadas" />
+</p>
